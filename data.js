@@ -1,13 +1,13 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-11-30T18:59:59.765Z",
-  "last_checked_at": "2026-11-30T18:59:59.765Z",
+  "generated_at": "2026-12-02T02:07:43.304Z",
+  "last_checked_at": "2026-12-02T02:07:43.304Z",
   "last_run_status": "fresh_data",
   "last_run_reason": null,
   "timezone": "Europe/Prague",
   "currency": "CZK",
   "total_roles": 20,
   "target_roles": 20,
-  "prague_hybrid_roles": 2,
+  "prague_hybrid_roles": 1,
   "validation_rule": "Live ATS discovery from Greenhouse and Lever, then validation of direct ads. Prague/hybrid prioritized, CEE/remote fallback allowed.",
   "roles": [
     {
@@ -39,38 +39,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
-    },
-    {
-      "title": "Senior Client Solutions Manager - ChatGPT Ads by Aleph",
-      "company": "Aleph",
-      "role_type": "Full time - permanent",
-      "location": "Prague, Czech Republic",
-      "estimated_compensation_czk_per_month": "110000-180000",
-      "match_rate": 70,
-      "url": "https://jobs.lever.co/aleph/e64caced-862b-47a2-b71b-eb3edb5a7f88",
-      "source": "Lever discovery",
-      "hr_sources": [
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Client%20Solutions%20Manager%20-%20ChatGPT%20Ads%20by%20Aleph%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Jobs.cz",
-          "url": "https://www.jobs.cz/prace/?q=Senior%20Client%20Solutions%20Manager%20-%20ChatGPT%20Ads%20by%20Aleph%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Prace.cz",
-          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Senior%20Client%20Solutions%20Manager%20-%20ChatGPT%20Ads%20by%20Aleph%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "StartupJobs",
-          "url": "https://www.startupjobs.com/jobs?search=Senior%20Client%20Solutions%20Manager%20-%20ChatGPT%20Ads%20by%20Aleph%20Aleph%20Prague%20hybrid"
-        }
-      ],
-      "link_verified": true,
-      "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Senior Key Account Manager - iGaming B2B",
@@ -101,7 +70,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Client Solutions Manager - Microsoft Ads",
@@ -132,7 +101,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Client Solutions Manager - Serbia",
@@ -163,7 +132,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Business Development Manager (LATAM)",
@@ -194,7 +163,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Client Success Director, West (R-20150)",
@@ -225,7 +194,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Sales Manager",
@@ -256,7 +225,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Demand Account Manager - Xsolla Ads & Rewards",
@@ -287,38 +256,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
-    },
-    {
-      "title": "Senior Product Manager - Xsolla Ads & Rewards",
-      "company": "Xsolla",
-      "role_type": "Full time",
-      "location": "Remote USA",
-      "estimated_compensation_czk_per_month": "110000-180000",
-      "match_rate": 70,
-      "url": "https://jobs.lever.co/xsolla/3ec4fcff-0a36-4f02-a2fc-47dc5a4e52b9",
-      "source": "Lever discovery",
-      "hr_sources": [
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards%20Xsolla%20Prague%20hybrid"
-        },
-        {
-          "label": "Jobs.cz",
-          "url": "https://www.jobs.cz/prace/?q=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards%20Xsolla%20Prague%20hybrid"
-        },
-        {
-          "label": "Prace.cz",
-          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards%20Xsolla%20Prague%20hybrid"
-        },
-        {
-          "label": "StartupJobs",
-          "url": "https://www.startupjobs.com/jobs?search=Senior%20Product%20Manager%20-%20Xsolla%20Ads%20%26%20Rewards%20Xsolla%20Prague%20hybrid"
-        }
-      ],
-      "link_verified": true,
-      "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Supply Account Manager - Xsolla Ads & Rewards",
@@ -349,7 +287,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Client Solutions Manager - TikTok",
@@ -380,7 +318,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Partnerships Solutions Lead - X (Twitter) Partnership",
@@ -411,7 +349,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Client Success Manager, Chicago/Midwest (R-20152)",
@@ -442,7 +380,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Product Owner, Xsolla Partner Network",
@@ -473,7 +411,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Principal Product Manager (R-19531)",
@@ -504,7 +442,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Technical Project Manager (R-20197)",
@@ -535,7 +473,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Account Manager - Microsoft Ads",
@@ -566,7 +504,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Client Solutions Manager - Spotify",
@@ -597,7 +535,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
     },
     {
       "title": "Sales Manager - Google Ads",
@@ -628,7 +566,69 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-11-30"
+      "link_checked_at": "2026-12-02"
+    },
+    {
+      "title": "Sales Manager - Microsoft Ads",
+      "company": "Aleph",
+      "role_type": "Full time - permanent",
+      "location": "Bucharest, Romania",
+      "estimated_compensation_czk_per_month": "110000-180000",
+      "match_rate": 60,
+      "url": "https://jobs.lever.co/aleph/f329d27e-c0e9-4ad2-b85b-63644540b0db",
+      "source": "Lever discovery",
+      "hr_sources": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Sales%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
+        },
+        {
+          "label": "Jobs.cz",
+          "url": "https://www.jobs.cz/prace/?q=Sales%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
+        },
+        {
+          "label": "Prace.cz",
+          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Sales%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
+        },
+        {
+          "label": "StartupJobs",
+          "url": "https://www.startupjobs.com/jobs?search=Sales%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
+        }
+      ],
+      "link_verified": true,
+      "link_status": 200,
+      "link_checked_at": "2026-12-02"
+    },
+    {
+      "title": "Sales Manager (Digital Advertising)",
+      "company": "Aleph",
+      "role_type": "Full time - permanent",
+      "location": "Bucharest, Romania",
+      "estimated_compensation_czk_per_month": "110000-180000",
+      "match_rate": 60,
+      "url": "https://jobs.lever.co/aleph/48cc3545-f2d1-40bb-b0fe-af0d5303f141",
+      "source": "Lever discovery",
+      "hr_sources": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Sales%20Manager%20(Digital%20Advertising)%20Aleph%20Prague%20hybrid"
+        },
+        {
+          "label": "Jobs.cz",
+          "url": "https://www.jobs.cz/prace/?q=Sales%20Manager%20(Digital%20Advertising)%20Aleph%20Prague%20hybrid"
+        },
+        {
+          "label": "Prace.cz",
+          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Sales%20Manager%20(Digital%20Advertising)%20Aleph%20Prague%20hybrid"
+        },
+        {
+          "label": "StartupJobs",
+          "url": "https://www.startupjobs.com/jobs?search=Sales%20Manager%20(Digital%20Advertising)%20Aleph%20Prague%20hybrid"
+        }
+      ],
+      "link_verified": true,
+      "link_status": 200,
+      "link_checked_at": "2026-12-02"
     }
   ]
 };
