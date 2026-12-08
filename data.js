@@ -1,6 +1,6 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-12-07T19:05:16.092Z",
-  "last_checked_at": "2026-12-07T19:05:16.092Z",
+  "generated_at": "2026-12-08T18:09:40.537Z",
+  "last_checked_at": "2026-12-08T18:09:40.537Z",
   "last_run_status": "fresh_data",
   "last_run_reason": null,
   "timezone": "Europe/Prague",
@@ -39,7 +39,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Senior Key Account Manager - iGaming B2B",
@@ -70,7 +70,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Client Solutions Manager - Microsoft Ads",
@@ -101,7 +101,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Client Solutions Manager - Serbia",
@@ -132,7 +132,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Business Development Manager (LATAM)",
@@ -163,7 +163,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Sales Manager",
@@ -194,7 +194,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Senior Regional Marketing Manager, India",
@@ -225,7 +225,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Supply Account Manager - Xsolla Ads & Rewards",
@@ -256,7 +256,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Client Solutions Manager - TikTok",
@@ -287,7 +287,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Partnerships Solutions Lead - X (Twitter) Partnership",
@@ -318,7 +318,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Product Owner, Xsolla Partner Network",
@@ -349,7 +349,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Principal Product Manager (R-19531)",
@@ -380,7 +380,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Technical Project Manager (R-20197)",
@@ -411,7 +411,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Account Manager - Microsoft Ads",
@@ -442,7 +442,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Client Solutions Manager - Spotify",
@@ -473,7 +473,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Sales Manager - Microsoft Ads",
@@ -504,7 +504,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Sales Manager (Digital Advertising)",
@@ -535,7 +535,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     },
     {
       "title": "Specialist, Data Intelligence & Analytics",
@@ -566,7 +566,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-07"
+      "link_checked_at": "2026-12-08"
     }
   ]
 };
