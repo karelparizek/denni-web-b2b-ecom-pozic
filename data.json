@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T20:43:56.527Z",
-  "last_checked_at": "2026-12-09T20:43:56.527Z",
+  "generated_at": "2026-12-10T22:29:04.761Z",
+  "last_checked_at": "2026-12-10T22:29:04.761Z",
   "last_run_status": "fresh_data",
   "last_run_reason": null,
   "timezone": "Europe/Prague",
   "currency": "CZK",
-  "total_roles": 17,
+  "total_roles": 15,
   "target_roles": 20,
   "prague_hybrid_roles": 1,
   "validation_rule": "Live ATS discovery from Greenhouse and Lever, then validation of direct ads. Prague/hybrid prioritized, CEE/remote fallback allowed.",
@@ -39,7 +39,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Senior Key Account Manager - iGaming B2B",
@@ -70,7 +70,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Client Solutions Manager - Microsoft Ads",
@@ -101,38 +101,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
-    },
-    {
-      "title": "Client Solutions Manager - Serbia",
-      "company": "Aleph",
-      "role_type": "Full time",
-      "location": "Belgrade, Serbia",
-      "estimated_compensation_czk_per_month": "110000-180000",
-      "match_rate": 78,
-      "url": "https://jobs.lever.co/aleph/16946502-06a6-40d2-a825-a35690f3eaed",
-      "source": "Lever discovery",
-      "hr_sources": [
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Client%20Solutions%20Manager%20-%20Serbia%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Jobs.cz",
-          "url": "https://www.jobs.cz/prace/?q=Client%20Solutions%20Manager%20-%20Serbia%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Prace.cz",
-          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Client%20Solutions%20Manager%20-%20Serbia%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "StartupJobs",
-          "url": "https://www.startupjobs.com/jobs?search=Client%20Solutions%20Manager%20-%20Serbia%20Aleph%20Prague%20hybrid"
-        }
-      ],
-      "link_verified": true,
-      "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Business Development Manager (LATAM)",
@@ -163,7 +132,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Sales Manager",
@@ -194,7 +163,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Senior Regional Marketing Manager, India",
@@ -225,7 +194,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Supply Account Manager - Xsolla Ads & Rewards",
@@ -256,38 +225,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
-    },
-    {
-      "title": "Client Solutions Manager - TikTok",
-      "company": "Aleph",
-      "role_type": "Full time - permanent",
-      "location": "Vilnius, Lithuania",
-      "estimated_compensation_czk_per_month": "110000-180000",
-      "match_rate": 68,
-      "url": "https://jobs.lever.co/aleph/c916f4d4-c8b4-4d78-9962-57c4b8b69793",
-      "source": "Lever discovery",
-      "hr_sources": [
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Client%20Solutions%20Manager%20-%20TikTok%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Jobs.cz",
-          "url": "https://www.jobs.cz/prace/?q=Client%20Solutions%20Manager%20-%20TikTok%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Prace.cz",
-          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Client%20Solutions%20Manager%20-%20TikTok%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "StartupJobs",
-          "url": "https://www.startupjobs.com/jobs?search=Client%20Solutions%20Manager%20-%20TikTok%20Aleph%20Prague%20hybrid"
-        }
-      ],
-      "link_verified": true,
-      "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Partnerships Solutions Lead - X (Twitter) Partnership",
@@ -318,7 +256,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Product Owner, Xsolla Partner Network",
@@ -349,7 +287,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Principal Product Manager (R-19531)",
@@ -380,7 +318,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Technical Project Manager (R-20197)",
@@ -411,7 +349,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Account Manager - Microsoft Ads",
@@ -442,7 +380,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Sales Manager - Microsoft Ads",
@@ -473,7 +411,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Sales Manager (Digital Advertising)",
@@ -504,7 +442,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     },
     {
       "title": "Specialist, Data Intelligence & Analytics",
@@ -535,7 +473,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-09"
+      "link_checked_at": "2026-12-10"
     }
   ]
 }
