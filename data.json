@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T02:13:24.223Z",
-  "last_checked_at": "2026-12-16T02:13:24.223Z",
+  "generated_at": "2026-12-16T17:05:18.568Z",
+  "last_checked_at": "2026-12-16T17:05:18.568Z",
   "last_run_status": "fresh_data",
   "last_run_reason": null,
   "timezone": "Europe/Prague",
   "currency": "CZK",
-  "total_roles": 14,
+  "total_roles": 13,
   "target_roles": 20,
   "prague_hybrid_roles": 1,
   "validation_rule": "Live ATS discovery from Greenhouse and Lever, then validation of direct ads. Prague/hybrid prioritized, CEE/remote fallback allowed.",
@@ -314,37 +314,6 @@
         {
           "label": "StartupJobs",
           "url": "https://www.startupjobs.com/jobs?search=Technical%20Project%20Manager%20(R-20197)%20Dun%20%26%20Bradstreet%20Prague%20hybrid"
-        }
-      ],
-      "link_verified": true,
-      "link_status": 200,
-      "link_checked_at": "2026-12-16"
-    },
-    {
-      "title": "Account Manager - Microsoft Ads",
-      "company": "Aleph",
-      "role_type": "Full time",
-      "location": "Warsaw, Poland",
-      "estimated_compensation_czk_per_month": "110000-180000",
-      "match_rate": 60,
-      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
-      "source": "Lever discovery",
-      "hr_sources": [
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Account%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Jobs.cz",
-          "url": "https://www.jobs.cz/prace/?q=Account%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "Prace.cz",
-          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Account%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
-        },
-        {
-          "label": "StartupJobs",
-          "url": "https://www.startupjobs.com/jobs?search=Account%20Manager%20-%20Microsoft%20Ads%20Aleph%20Prague%20hybrid"
         }
       ],
       "link_verified": true,
