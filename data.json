@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T12:01:01.542Z",
-  "last_checked_at": "2026-12-20T12:01:01.542Z",
+  "generated_at": "2026-12-21T14:59:10.196Z",
+  "last_checked_at": "2026-12-21T14:59:10.196Z",
   "last_run_status": "fresh_data",
   "last_run_reason": null,
   "timezone": "Europe/Prague",
   "currency": "CZK",
-  "total_roles": 12,
+  "total_roles": 11,
   "target_roles": 20,
   "prague_hybrid_roles": 1,
   "validation_rule": "Live ATS discovery from Greenhouse and Lever, then validation of direct ads. Prague/hybrid prioritized, CEE/remote fallback allowed.",
@@ -39,7 +39,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Senior Key Account Manager - iGaming B2B",
@@ -70,7 +70,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Client Solutions Manager - Microsoft Ads",
@@ -101,7 +101,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Business Development Manager (LATAM)",
@@ -132,7 +132,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Supply Account Manager - Xsolla Ads & Rewards",
@@ -163,7 +163,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Partnerships Solutions Lead - X (Twitter) Partnership",
@@ -194,7 +194,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Product Owner, Xsolla Partner Network",
@@ -225,38 +225,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
-    },
-    {
-      "title": "Principal Product Manager (R-19531)",
-      "company": "Dun & Bradstreet",
-      "role_type": "Employee: Full Time",
-      "location": "Warsaw - Poland",
-      "estimated_compensation_czk_per_month": "110000-180000",
-      "match_rate": 60,
-      "url": "https://jobs.lever.co/dnb/f9432b13-1ab6-419b-b521-7c955c0ce023",
-      "source": "Lever discovery",
-      "hr_sources": [
-        {
-          "label": "LinkedIn",
-          "url": "https://www.linkedin.com/jobs/search/?keywords=Principal%20Product%20Manager%20(R-19531)%20Dun%20%26%20Bradstreet%20Prague%20hybrid"
-        },
-        {
-          "label": "Jobs.cz",
-          "url": "https://www.jobs.cz/prace/?q=Principal%20Product%20Manager%20(R-19531)%20Dun%20%26%20Bradstreet%20Prague%20hybrid"
-        },
-        {
-          "label": "Prace.cz",
-          "url": "https://www.prace.cz/hledani/?search%5Bphrase%5D=Principal%20Product%20Manager%20(R-19531)%20Dun%20%26%20Bradstreet%20Prague%20hybrid"
-        },
-        {
-          "label": "StartupJobs",
-          "url": "https://www.startupjobs.com/jobs?search=Principal%20Product%20Manager%20(R-19531)%20Dun%20%26%20Bradstreet%20Prague%20hybrid"
-        }
-      ],
-      "link_verified": true,
-      "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Technical Project Manager (R-20197)",
@@ -287,7 +256,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Sales Manager - Microsoft Ads",
@@ -318,7 +287,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Sales Manager (Digital Advertising)",
@@ -349,7 +318,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     },
     {
       "title": "Specialist, Data Intelligence & Analytics",
@@ -380,7 +349,7 @@
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2026-12-20"
+      "link_checked_at": "2026-12-21"
     }
   ]
 }
