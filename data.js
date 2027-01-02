@@ -1,6 +1,6 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2027-01-01T14:52:03.835Z",
-  "last_checked_at": "2027-01-01T14:52:03.835Z",
+  "generated_at": "2027-01-02T13:32:01.858Z",
+  "last_checked_at": "2027-01-02T13:32:01.858Z",
   "last_run_status": "fresh_data",
   "last_run_reason": null,
   "timezone": "Europe/Prague",
@@ -39,7 +39,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Senior Business Development Manager - iGaming US & Canada",
@@ -70,7 +70,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Senior Key Account Manager - iGaming B2B",
@@ -101,7 +101,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Client Solutions Manager - Microsoft Ads",
@@ -132,7 +132,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Business Development Manager (LATAM)",
@@ -163,7 +163,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Senior Digital Experience Manager",
@@ -194,7 +194,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Supply Account Manager - Xsolla Ads & Rewards",
@@ -225,7 +225,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Partnerships Solutions Lead - X (Twitter) Partnership",
@@ -256,7 +256,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Product Owner, Xsolla Partner Network",
@@ -287,7 +287,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Technical Project Manager (R-20197)",
@@ -318,7 +318,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Sales Manager - Microsoft Ads",
@@ -349,7 +349,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Sales Manager (Digital Advertising)",
@@ -380,7 +380,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     },
     {
       "title": "Specialist, Data Intelligence & Analytics",
@@ -411,7 +411,7 @@ window.DASHBOARD_DATA = {
       ],
       "link_verified": true,
       "link_status": 200,
-      "link_checked_at": "2027-01-01"
+      "link_checked_at": "2027-01-02"
     }
   ]
 };
